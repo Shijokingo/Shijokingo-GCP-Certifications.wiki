@@ -22,3 +22,15 @@ Registration fee: $99
 Language: English
 Exam format: Multiple choice and multiple selected
 [Google Cloud Digital Leader Certification Exam Guide](https://cloud.google.com/certification/guides/cloud-digital-leader)
+
+As per Exam Guide
+
+Review the recommended curriculum, including the following on-demand courses and additional resources.
+
+Course - Business Transformation with Google Cloud
+
+Course - Google Cloud Product Fundamentals
+
+Impact Study - Google Cloud Adoption Framework
+
+Resource - Google Cloud Solutions
