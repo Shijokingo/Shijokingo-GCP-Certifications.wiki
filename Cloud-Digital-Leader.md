@@ -4,7 +4,8 @@ This is a new Certification launched from May 3, 2021 & was in Beta till May 17,
 
 Exam Home Page - [Cloud Digital Leader](https://cloud.google.com/certification/cloud-digital-leader)
 
-Cloud Digital Leader
+## Cloud Digital Leader
+
 A Cloud Digital Leader can articulate the capabilities of Google Cloud core products and services and how they benefit organizations. The Cloud Digital Leader can also describe common business use cases and how cloud solutions support an enterprise.
 
 The Cloud Digital Leader exam is job-role agnostic and does not require hands-on experience with Google Cloud.
