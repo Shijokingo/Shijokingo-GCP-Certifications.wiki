@@ -20,4 +20,4 @@ Length: 3 hours
 Registration fee: $99
 Language: English
 Exam format: Multiple choice and multiple selected
-Google Cloud Digital Leader Certification Exam Guide  - https://cloud.google.com/certification/guides/cloud-digital-leader
+[Google Cloud Digital Leader Certification Exam Guide](https://cloud.google.com/certification/guides/cloud-digital-leader)
